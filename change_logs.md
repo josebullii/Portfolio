@@ -6,6 +6,16 @@ Formato: `## [versión] - AAAA-MM-DD` seguido de los apartados **Añadido**, **C
 
 ---
 
+## [0.6.0] - 2026-12-03
+
+### Añadido
+- Proyecto "Pokemon to Linux" ([Port-Community-Pokemon-to-Linux](https://github.com/josebullii/Port-Community-Pokemon-to-Linux)) en la sección de proyectos, con su imagen `public/images/mudkip_pixelart.png` en el cuadradito del icono.
+
+### Corregido
+- `package.json` actualizado a la versión correcta (estaba en 0.5.1).
+
+---
+
 ## [0.5.2] - 2026-11-24
 
 ### Cambiado
