@@ -60,6 +60,15 @@ export const projects = [
     tags: ['Web app'],
     image: '/images/olivia.png',
   },
+  {
+    name: 'Pokemon to Linux',
+    url: 'https://github.com/josebullii/Port-Community-Pokemon-to-Linux',
+    status: 'En desarrollo',
+    description:
+      'Programa para portear juegos comunitarios de Pokémon a Linux.',
+    tags: ['Python', 'Linux'],
+    image: '/images/mudkip_pixelart.png',
+  },
 ]
 
 export const contact = {
